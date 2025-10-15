@@ -1,0 +1,23 @@
+  1. *.csv
+     name , age
+     '홍길동' , 30
+     '김길동' , 20
+     
+  3. *.json
+     [{'name':'홍길동' , 'age' : 30},
+     {'name':'김길동' , 'age' : 20}]
+
+  4. *.xml(open API 결과)
+        <person>
+             <name>홍길동</name>
+             <age>30</age>
+        </person>
+ 
+        <person>
+             <name>김길동</name>
+             <age>20</age>
+        </person>
+
+ 5. *.xlsx : 엑셀파일
+
+ 6. *.txt : 히스토리
